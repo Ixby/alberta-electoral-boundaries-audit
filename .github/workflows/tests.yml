@@ -48,7 +48,7 @@ env:
   # tests/test_published_numbers.py, tests/test_scoring.py and
   # tests/test_map_explorer_geojson.py.
   LFS_TEST_FILES: >-
-    data/shapefiles/canonical/ea_majority_2026_eds.gpkg,data/shapefiles/canonical/ea_minority_2026_eds.gpkg,data/shapefiles/derived/va_polygons_with_2023_votes.gpkg,data/shapefiles/derived/va_polygons_all_2023_ballots_primary.gpkg
+    data/shapefiles/canonical/ea_majority_2026_eds.gpkg,data/shapefiles/canonical/ea_minority_2026_eds.gpkg,data/shapefiles/derived/va_polygons_with_2023_votes.gpkg,data/shapefiles/derived/va_polygons_all_2023_ballots_primary.gpkg,data/shapefiles/derived/va_polygons_all_2023_ballots_p.gpkg
 
 jobs:
   python:
