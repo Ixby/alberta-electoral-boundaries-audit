@@ -31,6 +31,7 @@ Each file is an unaltered copy of a public document, kept so a reader can check 
 | `hansard/alberta_hansard_2026-11-24_afternoon.pdf` | Alberta Hansard, 2026-11-24 afternoon: Government Motion 48 (time allocation), Bill 40 second reading | https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261124_1330_01_han.pdf | 2026-11-26 13:06 |
 | `hansard/alberta_hansard_2026-11-25_afternoon.pdf` | Alberta Hansard, 2026-11-25 afternoon: Bill 40 third reading, pp. 2393–2400 | https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261125_1330_01_han.pdf | 2026-11-26 13:04 |
 | `elections_alberta/ea_maps_page_2026-11-26.html` | Elections Alberta "Maps" page, as served: no file yet for the 91 divisions | https://www.elections.ab.ca/resources/maps/ | 2026-11-26 13:07 |
+| `legislature/lo_committee_transcript_2026-11-05.pdf` | Standing Committee on Legislative Offices, transcript of 2026-11-05 (Elections Alberta budget): Mr. Kaye, acting deputy chief electoral officer, "a reasonable implementation period ... for a boundary change is 12 to 18 months"; Mr. McClure, Chief Electoral Officer, "If we start at the end of the sitting and we have 91, we can deliver." | https://docs.assembly.ab.ca/LADDAR_files/docs/committees/LO/legislature_31/session_2/20261105_1500_01_lo.pdf | 2026-11-26 13:10 |
 
 Full hashes:
 
@@ -59,6 +60,7 @@ a71ca8e79d83e1366d32619c619941fbde635f699acfde2dcc28f7e238684570  assembly_bill_
 586d87f7e7af4ecb9607eaa67eceff5f2395f451c8cfe337c309f000533466f7  alberta_hansard_2026-11-24_afternoon.pdf
 862cc16cbd38f12165266fb265e8d609b62eea4e58a18b2bec9f5d307aa8087d  alberta_hansard_2026-11-25_afternoon.pdf
 bfb75165a1482a08384b1d9f9bf6c6062acfe511cd6ca6877bbf22f3f2ca43cb  ea_maps_page_2026-11-26.html
+02419e7136aa214b7065c694f69d8f414d836292d8d1bba30559398b2faec1b4  lo_committee_transcript_2026-11-05.pdf
 ```
 
 The Assembly's news page is built on each request, so a fresh download will not match the hash above byte for byte; the committed copy is the page as served on 2026-11-01. The transcript PDF downloaded again on 2026-11-01 matched its hash exactly.
