@@ -1,0 +1,95 @@
+/*
+  Alberta Electoral Boundary Audit — shared styles for the page-drawn charts
+  © Will Conner 2026 | GNU GPL v3.0 <https://www.gnu.org/licenses/gpl-3.0.html>
+
+  Series colours were checked with the dataviz palette validator on 2026-11-26:
+  light #00826f / #6b35a7 on #f9f7f2 and dark #2aa892 / #9d74d8 on #1e1f26 pass
+  lightness, chroma, colour-blind separation (deutan ΔE 17.5 light, 12.5 dark),
+  normal-vision separation and 3:1 contrast. The 2019 map is a grey reference
+  mark, always labelled by name, so it is never told apart by colour alone.
+*/
+.chart {
+	--c-majority: #00826f;
+	--c-majority-2: #4fb3a3;
+	--c-minority: #6b35a7;
+	--c-minority-2: #9a6fcd;
+	--c-minority-3: #c4a8e3;
+	--c-ref: #6b6b6b;
+	--c-ink: #1a1a1a;
+	--c-ink-2: #444;
+	--c-ink-3: #666;
+	--c-rule: #c9c4b8;
+	--c-track: #ece8df;
+	--c-zone: rgba(107, 53, 167, 0.1);
+	--c-surface: #f9f7f2;
+	--c-on-1: #fff;
+	--c-on-2: #1a1a1a;
+	margin: 1.25rem 0 0.5rem;
+	padding: 1rem 1rem 0.75rem;
+	background: var(--c-surface);
+	border: 1px solid var(--c-rule);
+	border-radius: 6px;
+	color: var(--c-ink);
+	font-size: 0.9rem;
+	line-height: 1.35;
+	text-align: start;
+}
+:root[data-theme='dark'] .chart {
+	--c-majority: #2aa892;
+	--c-majority-2: #1d7668;
+	--c-minority: #9d74d8;
+	--c-minority-2: #7a54b3;
+	--c-minority-3: #5b3d88;
+	--c-ref: #9ea8c0;
+	--c-ink: #dde2ed;
+	--c-ink-2: #b8c2d8;
+	--c-ink-3: #8891a8;
+	--c-rule: #38394a;
+	--c-track: #2e2f3e;
+	--c-zone: rgba(157, 116, 216, 0.16);
+	--c-surface: #1e1f26;
+	--c-on-1: #111;
+	--c-on-2: #fff;
+}
+.chart * {
+	box-sizing: border-box;
+}
+.chart .chart-note {
+	margin: 0.6rem 0 0;
+	font-size: 0.8rem;
+	color: var(--c-ink-3);
+}
+.chart .swatch {
+	display: inline-block;
+	width: 0.8rem;
+	height: 0.8rem;
+	border-radius: 2px;
+	vertical-align: -0.1rem;
+	margin-inline-end: 0.35rem;
+	flex: none;
+}
+.chart .dash {
+	display: inline-block;
+	width: 0;
+	height: 0.95rem;
+	border-inline-start: 2px dashed var(--c-ink-2);
+	vertical-align: -0.15rem;
+	margin-inline: 0.2rem 0.4rem;
+}
+.chart .legend {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35rem 1.1rem;
+	margin: 0 0 0.75rem;
+	font-size: 0.82rem;
+	color: var(--c-ink-2);
+}
+.chart .legend span {
+	display: inline-flex;
+	align-items: center;
+}
+/* The charts lay out left to right on every page, so a right-to-left language
+   keeps the number line's direction: minus on the left, the UCP side on the right. */
+.chart .ltr {
+	direction: ltr;
+}

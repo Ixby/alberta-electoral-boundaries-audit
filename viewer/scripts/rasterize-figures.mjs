@@ -22,12 +22,8 @@ const dir = resolve(__dirname, '../../docs/images');
 // Figure → its on-page CSS width (the width attribute in +page.svelte).
 // Rasters are rendered at 2× that width so they stay sharp on high-DPI
 // screens. Keep in sync with copy-figures.mjs DEPLOYED_FIGURES.
-const FIGURES = {
-	lane1_dotplot: 463,
-	lane2_bars: 441,
-	stakes_quadrant: 474,
-	figure_airdrie_v3: 504
-};
+// 2026-11-26: empty. The pages draw their charts themselves (viewer/src/lib/charts/).
+const FIGURES = {};
 const SCALE = 2;
 // The figures' baked-in paper colour (matches .chart-img background), so any
 // transparent pixels flatten to the same sheet in the JPEG.

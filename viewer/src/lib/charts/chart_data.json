@@ -1,0 +1,141 @@
+{
+ "about": "Numbers behind the site's charts. Written by analysis/scripts/build_site_chart_data.py; do not edit by hand.",
+ "sources": [
+  {
+   "path": "data/outputs/airdrie_split_shares_2026-10-31.json",
+   "sha256": "e82f2d3d599489674e46e04f915b0668c9075a6027a74a4235d4595becf704ee"
+  },
+  {
+   "path": "data/reference/majority_2026_populations.csv",
+   "sha256": "9e5c36b2a7ad66cab7c15b6f43dde4e561554a4befbaf1c9a10e6bd5fc6d5c51"
+  },
+  {
+   "path": "data/reference/minority_2026_populations.csv",
+   "sha256": "04152d6a6f86d248a6730cc51ef2f93c80eba302fcc1c56cb266a63a19ae52b2"
+  },
+  {
+   "path": "analysis/scripts/electoral_forensics_population.py",
+   "sha256": "8fd7db4e08b8e6dd93b71d8756e02b5768815790c66f833210d35cc34c52af6f"
+  },
+  {
+   "path": "findings/advance_vote_profile/outputs/ensemble_ranks_p.json",
+   "sha256": "51a672a188d739b57e6d7e90f5ac97a164b0a62228b5104b7a3c6b2a77c07d8f"
+  },
+  {
+   "path": "findings/advance_vote_profile/outputs/thresholds_p.json",
+   "sha256": "ef596a413f5c2f87f4c5bf6c413d819b8b5f05341f7752509bc6b4390326636a"
+  }
+ ],
+ "airdrie": {
+  "census_2021": 74100,
+  "majority": [
+   {
+    "district": "Airdrie-West",
+    "residents": 37514,
+    "share_of_city": 0.5063,
+    "share_of_district": 0.9752
+   },
+   {
+    "district": "Airdrie-East",
+    "residents": 36586,
+    "share_of_city": 0.4937,
+    "share_of_district": 0.7582
+   }
+  ],
+  "minority": [
+   {
+    "district": "Airdrie-East",
+    "residents": 40501,
+    "share_of_city": 0.5466,
+    "share_of_district": 0.8957
+   },
+   {
+    "district": "Calgary-Airdrie",
+    "residents": 17752,
+    "share_of_city": 0.2396,
+    "share_of_district": 0.438
+   },
+   {
+    "district": "Calgary-Foothills-Airdrie West",
+    "residents": 15496,
+    "share_of_city": 0.2091,
+    "share_of_district": 0.3408
+   },
+   {
+    "district": "Olds-Three Hills-Didsbury",
+    "residents": 351,
+    "share_of_city": 0.0047,
+    "share_of_district": 0.0076
+   }
+  ]
+ },
+ "structural": {
+  "spread": {
+   "majority": 3180,
+   "minority": 4707,
+   "pct_wider": 48
+  },
+  "calgary_zone": {
+   "majority": 2.8,
+   "minority": 11.5,
+   "line": 5
+  },
+  "flagged": {
+   "majority": 0,
+   "minority": 3,
+   "minority_flagged": 4,
+   "line": 1
+  },
+  "airdrie": {
+   "majority": 2,
+   "minority": 4
+  },
+  "airdrie_smallest_piece": 351,
+  "summary": {
+   "majority": 0,
+   "minority": 4,
+   "of": 5,
+   "line": 4
+  }
+ },
+ "eg": {
+  "plans": 1010000,
+  "median": -0.0105228205824697,
+  "line_p95": 0.0215027622767721,
+  "minority_reached_by": 192,
+  "maps": {
+   "enacted_2019_87": {
+    "value": -0.02636,
+    "percentile": 21.05
+   },
+   "majority_89": {
+    "value": -0.02827,
+    "percentile": 18.41
+   },
+   "minority_89": {
+    "value": 0.056440000000000004,
+    "percentile": 99.98
+   }
+  }
+ },
+ "lean": {
+  "line_p95": 0.0215027622767721,
+  "maps": {
+   "enacted_2019_87": {
+    "eg": -0.02636,
+    "flags": 0,
+    "of": 4
+   },
+   "majority_89": {
+    "eg": -0.02827,
+    "flags": 0,
+    "of": 5
+   },
+   "minority_89": {
+    "eg": 0.056440000000000004,
+    "flags": 4,
+    "of": 5
+   }
+  }
+ }
+}
