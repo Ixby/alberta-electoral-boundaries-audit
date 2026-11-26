@@ -24,12 +24,11 @@ if (!existsSync(src)) {
 // content to docs/images/. Only figures actually embedded by the viewer
 // get deployed; add a name here when a page starts using it (and to FIGURES
 // in rasterize-figures.mjs).
-const DEPLOYED_FIGURES = new Set([
-	'lane1_dotplot.svg',
-	'lane2_bars.svg',
-	'stakes_quadrant.svg',
-	'figure_airdrie_v3.svg'
-]);
+// 2026-11-26: the four charts the pages used are now drawn in the page from
+// viewer/src/lib/charts/chart_data.json, so every label is translated and the
+// vote-based ones count all ballots under rule P. No article figure is deployed;
+// the SVGs stay in data/maps/article/ for the reports.
+const DEPLOYED_FIGURES = new Set([]);
 
 let copied = 0;
 for (const f of readdirSync(src)) {

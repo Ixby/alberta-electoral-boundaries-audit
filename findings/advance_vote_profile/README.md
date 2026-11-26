@@ -267,6 +267,8 @@ The scorecard under P, with M0 beside it, is in `scorecard_p.md`; the panel and 
 | `10_replay_p.py` | Commands, check and ranking for the replays on another machine |
 | `11_thresholds_p.py` | P1's and S5's lines from the replayed canonical ensemble |
 | `12_scorecard_p.py`, `scorecard_p.md` | The scorecard under P, with M0 beside it |
+| `13_s5_decompose.py`, `outputs/s5_decomposition.json` | The S5 neighbour-drain score broken into the district pairs it is made of, on each vote file |
+| `14_packing_p.py`, `outputs/packing_p.json` | The packing test's margin criterion (P2, academic report §5.3.1) rerun on all ballots under P, with M0 beside it |
 | `REPLAY.md` | What to run there, the checks, what to bring back |
 | `_models.py`, `_common.py` | The rules, the loaders, the output helpers |
 | `inputs/advance_poll_geocodes.csv` | Geocodes for the advance polls (252 rows, 156 located; cannot be regenerated bit for bit, as OpenStreetMap changes daily) |

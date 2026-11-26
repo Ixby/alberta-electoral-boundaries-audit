@@ -29,7 +29,7 @@
   import { base } from '$app/paths';
   import { lang } from '$lib/i18n/store.svelte';
   import { t } from '$lib/i18n/dict';
-  import FigureLightbox from '$lib/components/FigureLightbox.svelte';
+  import LeanStructureChart from '$lib/charts/LeanStructureChart.svelte';
 
   // Locale strings may hold __BASE__ in links; resolve it to the deploy base.
   const h = (key: string) => t(lang.current, key).replaceAll('__BASE__', base);
@@ -135,10 +135,7 @@
         </table>
       </div>
       <figure>
-        <picture>
-          <source type="image/webp" srcset="{base}/images/stakes_quadrant.webp">
-          <img src="{base}/images/stakes_quadrant.jpg" data-full="{base}/images/stakes_quadrant.svg" alt={t(lang.current, 'stakes.scorecard_fig_alt')} class="chart-img" width="474" height="377" loading="lazy" decoding="async">
-        </picture>
+        <LeanStructureChart label={t(lang.current, 'stakes.scorecard_fig_alt')} />
         <figcaption>{@html h('home.know.fig_caption')}</figcaption>
       </figure>
       <h3 id="what-the-machine-can-t-see">{t(lang.current, 'home.know.h3_6')}</h3>
@@ -225,7 +222,6 @@ python analysis/scripts/joint_outlier_score_canonical.py</code></pre>
   </div>
 </main>
 
-<FigureLightbox />
 
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -347,7 +343,6 @@ python analysis/scripts/joint_outlier_score_canonical.py</code></pre>
   th, td { border: 1px solid rgba(0,0,0,0.12); padding: 0.45rem 0.6rem; text-align: start; vertical-align: top; }
   :global(:root[data-theme="dark"]) th, :global(:root[data-theme="dark"]) td { border-color: rgba(255,255,255,0.14); }
   figure { margin: 1.2rem 0; text-align: center; }
-  .chart-img { max-width: 100%; height: auto; border: 1px solid rgba(0,0,0,0.1); border-radius: 4px; background: #f9f7f2; padding: 0.5rem; }
   figcaption { font-size: 0.82rem; color: #6b6b66; margin-top: 0.4rem; text-align: start; }
   .glossary { display: grid; gap: 0.9rem; }
   .glossary dt { font-weight: 700; }

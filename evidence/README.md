@@ -25,6 +25,12 @@ Each file is an unaltered copy of a public document, kept so a reader can check 
 | `legislature/iap_report_2026_hires_text/` | Text layer of the IAP report's high-resolution PDF, one file per PDF page (pdftotext 4.06, -layout); README gives the source file, size and SHA-256 (d8ae78ab…75122) and the per-page hashes. The PDF itself is the row above (Git LFS, 847,622,582 bytes, about 808 MiB) | https://librarysearch.assembly.ab.ca/client/en_CA/search/asset/236105/1 | 2026-11-02 18:06 MST |
 | `commission_reports/abebc_2025_interim_report.pdf` (Git LFS) | 2025 Electoral Boundaries Commission interim report; 214 pages; PDF created 2025-10-22; Appendix E gives each division's population | https://www.elections.ab.ca/uploads/2025-Interim-Report-Original.pdf | 2026-11-06 03:01 MST |
 | `correspondence/elections_alberta_gis_2026-10-28.md` | Email exchange with Elections Alberta's Geomatics Team Lead on shapefiles for the new boundaries; contact details removed | provided by the author | 2026-11-02 |
+| `legislation/bill_40_electoral_divisions_act_2026_first_reading.pdf` | Bill 40, Electoral Divisions Act, as introduced 2026-11-16; 4 pages. Its path and what it says: `legislation/bill_40_electoral_divisions_act_2026.md` | https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-040.pdf | 2026-11-26 13:05 Alberta time (UTC−6) |
+| `legislature/assembly_bill_40_status_page_2026-11-26.html` | Assembly status page for Bill 40, as served (stamped 11/26/2026 1:05 PM; no royal assent row) | https://www.assembly.ab.ca/assembly-business/bills/bill?billinfoid=12143&from=bills | 2026-11-26 13:05 |
+| `hansard/alberta_hansard_2026-11-16_afternoon.pdf` | Alberta Hansard, 2026-11-16 afternoon: Bill 40 first reading, p. 2158 | https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261116_1330_01_han.pdf | 2026-11-26 13:06 |
+| `hansard/alberta_hansard_2026-11-24_afternoon.pdf` | Alberta Hansard, 2026-11-24 afternoon: Government Motion 48 (time allocation), Bill 40 second reading | https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261124_1330_01_han.pdf | 2026-11-26 13:06 |
+| `hansard/alberta_hansard_2026-11-25_afternoon.pdf` | Alberta Hansard, 2026-11-25 afternoon: Bill 40 third reading, pp. 2393–2400 | https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_2/20261125_1330_01_han.pdf | 2026-11-26 13:04 |
+| `elections_alberta/ea_maps_page_2026-11-26.html` | Elections Alberta "Maps" page, as served: no file yet for the 91 divisions | https://www.elections.ab.ca/resources/maps/ | 2026-11-26 13:07 |
 
 Full hashes:
 
@@ -47,6 +53,12 @@ f7fa90058866f30d0b02d3a9d8518e58a4305e50b40baa0031030eff3d7761df  votes_proceedi
 a4f04674a224cee7ee60ce7b1008e9d36285afdd15a4b705dda891fc474f5a68  alberta_hansard_2026-04-21_afternoon.pdf
 1cb5044d9e137d1110e277b1ee068b00cedd65d8958abea4e127b9887cb64b4f  ea_maps_page_2026-11-02.html
 67f6fb7830356c9830f63ee15bdf5fb2c4e54dab2984c14ceeb449368ba68a9f  abebc_2025_interim_report.pdf
+5dc513697f96ab8bf2dc966e3c0017ab473352bed9078972f3948eb0791cd63e  bill_40_electoral_divisions_act_2026_first_reading.pdf
+a71ca8e79d83e1366d32619c619941fbde635f699acfde2dcc28f7e238684570  assembly_bill_40_status_page_2026-11-26.html
+2baaa37bbc2839ce02387c9ea9c0713c52cf1ff6d74542b51b995dc122d885a9  alberta_hansard_2026-11-16_afternoon.pdf
+586d87f7e7af4ecb9607eaa67eceff5f2395f451c8cfe337c309f000533466f7  alberta_hansard_2026-11-24_afternoon.pdf
+862cc16cbd38f12165266fb265e8d609b62eea4e58a18b2bec9f5d307aa8087d  alberta_hansard_2026-11-25_afternoon.pdf
+bfb75165a1482a08384b1d9f9bf6c6062acfe511cd6ca6877bbf22f3f2ca43cb  ea_maps_page_2026-11-26.html
 ```
 
 The Assembly's news page is built on each request, so a fresh download will not match the hash above byte for byte; the committed copy is the page as served on 2026-11-01. The transcript PDF downloaded again on 2026-11-01 matched its hash exactly.

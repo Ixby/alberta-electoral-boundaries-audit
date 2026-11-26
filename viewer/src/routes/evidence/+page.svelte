@@ -14,7 +14,9 @@
 	import { base } from '$app/paths';
 	import { lang } from '$lib/i18n/store.svelte';
 	import { t } from '$lib/i18n/dict';
-	import FigureLightbox from '$lib/components/FigureLightbox.svelte';
+	import AirdrieSplitChart from '$lib/charts/AirdrieSplitChart.svelte';
+	import EfficiencyGapChart from '$lib/charts/EfficiencyGapChart.svelte';
+	import StructuralTestsChart from '$lib/charts/StructuralTestsChart.svelte';
 
 	type Item = { n: number; app?: string; context?: boolean; canada?: boolean; brief?: boolean };
 	// canada:false = the beat had nothing to say ("Nothing", "Not applicable");
@@ -101,10 +103,7 @@
 					{/if}
 					{#if it.n === 1}
 						<figure>
-							<picture>
-								<source type="image/webp" srcset="{base}/images/figure_airdrie_v3.webp" />
-								<img src="{base}/images/figure_airdrie_v3.jpg" data-full="{base}/images/figure_airdrie_v3.svg" alt={t(lang.current, 'body.cpd.fig_alt')} class="chart-img" width="504" height="336" loading="lazy" decoding="async" />
-							</picture>
+							<AirdrieSplitChart label={t(lang.current, 'body.cpd.fig_alt')} />
 							<figcaption>{t(lang.current, 'body.cpd.fig_caption')}</figcaption>
 						</figure>
 					{/if}
@@ -122,10 +121,7 @@
 					{/if}
 					{#if it.n === 7}
 						<figure>
-							<picture>
-								<source type="image/webp" srcset="{base}/images/lane1_dotplot.webp" />
-								<img src="{base}/images/lane1_dotplot.jpg" data-full="{base}/images/lane1_dotplot.svg" alt={t(lang.current, 'body.litmus.fig_alt')} class="chart-img" width="463" height="251" loading="lazy" decoding="async" />
-							</picture>
+							<EfficiencyGapChart label={t(lang.current, 'body.litmus.fig_alt')} />
 							<figcaption>{@html t(lang.current, 'body.litmus.fig_caption')}</figcaption>
 						</figure>
 					{/if}
@@ -138,10 +134,7 @@
 			{/each}
 			{#if g.key === 'group_map'}
 				<figure id="act-1-picture">
-					<picture>
-						<source type="image/webp" srcset="{base}/images/lane2_bars.webp" />
-						<img src="{base}/images/lane2_bars.jpg" data-full="{base}/images/lane2_bars.svg" alt={t(lang.current, 'body.impact.fig_alt')} class="chart-img" width="441" height="531" loading="lazy" decoding="async" />
-					</picture>
+					<StructuralTestsChart label={t(lang.current, 'body.impact.fig_alt')} />
 					<figcaption>{t(lang.current, 'body.impact.fig_caption')}</figcaption>
 				</figure>
 			{/if}
@@ -175,7 +168,6 @@
 	</div>
 </main>
 
-<FigureLightbox />
 
 <style>
 	*,
@@ -295,17 +287,6 @@
 	figure {
 		margin: 1.2rem 0;
 		text-align: center;
-	}
-	.chart-img {
-		max-width: 100%;
-		height: auto;
-		border: 1px solid rgba(0, 0, 0, 0.1);
-		border-radius: 4px;
-		background: #f9f7f2;
-		padding: 0.5rem;
-	}
-	:global(:root[data-theme='dark']) .chart-img {
-		filter: brightness(0.88) contrast(0.95);
 	}
 	#newer-checks h2,
 	#sides h2 {
