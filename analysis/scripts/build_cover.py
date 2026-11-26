@@ -90,9 +90,19 @@ def find_browser() -> str:
 # ==========================================================
 
 
-VA_VOTES_PATH = (
-    data_loader._resolve_path("data") / "shapefiles" / "derived" / "va_polygons_with_2023_votes.gpkg"
-)
+# Voting-area votes. Default (2026-11-26, the author's ruling "all ballots, every
+# test"): all 2023 ballots, early ones placed under the registered rule P
+# (Amendment 14). COVER_VOTES=election_day restores the old election-day file.
+VA_VOTES_FILES = {
+    "rule_p": data_loader._resolve_path("data") / "shapefiles" / "derived" / "va_polygons_all_2023_ballots_p.gpkg",
+    "election_day": data_loader._resolve_path("data") / "shapefiles" / "derived" / "va_polygons_with_2023_votes.gpkg",
+}
+VA_VOTES_PATH = VA_VOTES_FILES[os.environ.get("COVER_VOTES", "rule_p")]
+
+# Which map the home-page cover shows. Default (2026-11-26): the advisory panel's
+# 91-riding map as the audit rebuilt it from the panel's report (provisional:
+# the official boundary files are not available to the audit).
+COVER_MAP = os.environ.get("COVER_MAP", "panel")
 
 _DOCS = REPO_ROOT / "docs"
 
@@ -115,6 +125,12 @@ MAP_VARIANTS = {
         "shp": None,
         "name_candidates": ["name_2026", "EDName2025", "ED_NAME", "NAME"],
         "svg": data_loader._resolve_path("data") / "maps" / "cover_art_majority_hires.svg",
+    },
+    "panel": {
+        "candidates": [REPO_ROOT / "data" / "shapefiles" / "iap_assembled" / "iap_2026_assembled_v3.gpkg"],
+        "shp": None,
+        "name_candidates": ["EDName2025", "district", "ED_NAME", "NAME"],
+        "svg": data_loader._resolve_path("data") / "maps" / "cover_art_panel_hires.svg",
     },
     "2019": {
         "candidates": None,
@@ -594,10 +610,10 @@ def _prepare_map_data(map_key: str):
     return eds, name_col, va_render, _va_ed_map
 
 
-def build_cover_art(map_key: str = "minority") -> Path:
+def build_cover_art(map_key: str = COVER_MAP) -> Path:
     """Render one of three map variants coloured by 2023 two-party vote share.
 
-    map_key: "minority" | "majority" | "2019"
+    map_key: "panel" | "minority" | "majority" | "2019"
     """
     cfg = MAP_VARIANTS[map_key]
     eds, name_col, va_render, _va_ed_map = _prepare_map_data(map_key)
@@ -674,7 +690,7 @@ def build_cover_art(map_key: str = "minority") -> Path:
 
     _save_kwargs = dict(bbox_inches="tight", pad_inches=0.02, facecolor="none", transparent=True)
     # Screen-res PNG (minority only) — still used by the PDF cover + WebGL fallback.
-    if map_key == "minority":
+    if map_key == COVER_MAP:
         COVER_ART_PNG.parent.mkdir(parents=True, exist_ok=True)
         plt.savefig(COVER_ART_PNG, dpi=200, **_save_kwargs)
         print(f"[build_cover] Wrote screen-res art {COVER_ART_PNG.relative_to(REPO_ROOT)}")
@@ -708,8 +724,10 @@ def build_map_variants() -> None:
 
 
 def main() -> int:
-    # 1. Hero art (minority = default / cover map)
-    build_cover_art()
+    # 1. Hero art (COVER_MAP; the panel's reconstructed 91-riding map by default)
+    build_cover_art(COVER_MAP)
+    if os.environ.get("COVER_ONLY") == "1":
+        return 0
     # 2. Majority and 2019 variants + map-explorer GeoJSON exports
     build_map_variants()
     return 0

@@ -107,10 +107,10 @@ export default {
 		h1: 'Laws, Norms, & Statistics: An Audit of the 2026 Alberta Electoral Boundaries Commission Reports',
 		subtitle:
 			"Alberta's commission produced two competing riding maps in 2026. I ran the same tests on both and asked one question: do they treat voters the same way?",
-		badge: 'Cover: the commission\'s minority map (final report, March 2026)',
+		badge: 'Cover: the advisory panel\'s 91-riding map, rebuilt from its report (provisional)',
 		cover_note: 'Click the map to zoom in. Switch between the commission\'s two maps and the 2019 map, the one in use today. Pin the view and flip between them. The lines move. The voters stay put. The panel\'s new map is not in the explorer yet.',
 		image_alt:
-			'Alberta electoral district map — minority commission proposal, coloured by 2023 vote',
+			'Map of Alberta\'s 91 ridings in the advisory panel\'s map, rebuilt from its report and provisional, with each voting area coloured by its 2023 vote, counting all ballots',
 		map_hint: 'Click to explore interactively',
 		btn_title: 'Click to open interactive map',
 		btn_aria: 'Click to explore interactively'
@@ -271,7 +271,7 @@ export default {
 			cant3: 'That the pattern will come back. The map that has it was never enacted, and on provisional results the panel\'s map doesn\'t repeat it.',
 			cant4: "How a court would rule.",
 			p5: '<strong>About the word in the title.</strong> Gerrymandering means drawing the lines to give a party an advantage. Both sides used the word on the floor of the Legislature on November 4, 2026, and it is the name this fight goes by. That is why it is in the title. Canadian law has no offence by that name, so no court will rule on gerrymandering as such. That doesn\'t mean it can\'t happen here. I measure what maps do. I don\'t call any of them a gerrymander.',
-			p6: '<strong>Reading the cover map.</strong> Each of Alberta\'s 4,765 voting areas is coloured by its 2023 vote: orange for NDP, blue for UCP. The colour is deep only where many people live, so wide, empty areas stay pale. Land with no polling station and no recorded voters is white. The lines are the commission minority\'s 89 proposed ridings. <a href="__BASE__/explorer">Open the map explorer</a> to switch maps.',
+			p6: '<strong>Reading the cover map.</strong> Each of Alberta\'s 4,765 voting areas is coloured by its 2023 vote, counting all ballots: orange for NDP, blue for UCP. Early ballots are reported only for each old riding, so their share in each area is an estimate under rule P. The colour is deep only where many people live, so wide, empty areas stay pale. The lines are the advisory panel\'s 91 ridings, the map in Bill 40, as I rebuilt them from the panel\'s report. Until I have the official files, they are provisional. <a href="__BASE__/explorer">Open the map explorer</a> to switch maps.',
 		},
 		does: {
 			h: "What the minority map does",
